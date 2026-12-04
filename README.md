@@ -1,3 +1,5 @@
+![Aramaki Yakumo wallpaper preview](assets/loading.jpg)
+
 # Aramaki Yakumo
 
 A Blue Archive web wallpaper for Wallpaper Engine.
